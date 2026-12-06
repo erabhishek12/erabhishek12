@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+<title id="title">Abhishek Kumar — Developer</title><desc id="desc">Building useful software with care. Web, mobile and desktop.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern><clipPath id="clip"><rect width="1280" height="380" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1280" height="380" fill="#101214"/><rect width="1280" height="380" fill="url(#grid)"/><path d="M0 379H1280" stroke="#d9b979" stroke-width="2"/>
+<rect x="62" y="57" width="32" height="4" rx="2" fill="#d9b979"/><text x="110" y="64" fill="#b2b5bb" font-family="monospace" font-size="14" letter-spacing="2">ERABHISHEK12 / DEVELOPER</text>
+<text x="60" y="158" fill="#f1f0ec" font-family="Arial, sans-serif" font-weight="700" font-size="66" letter-spacing="-2">Abhishek Kumar.</text>
+<text x="64" y="211" fill="#c5c6c9" font-family="Arial, sans-serif" font-size="25">Useful software. Thoughtful interfaces.</text>
+<text x="64" y="251" fill="#c5c6c9" font-family="Arial, sans-serif" font-size="25">Built to work beyond the demo.</text>
+<text x="64" y="328" fill="#d9b979" font-family="monospace" font-size="15">WEB / MOBILE / DESKTOP</text><text x="1180" y="328" text-anchor="end" fill="#969ba2" font-family="monospace" font-size="15">BIHAR, INDIA</text>
+<g transform="translate(907 94)"><rect width="302" height="177" rx="12" fill="#171a1e" stroke="#33383e"/><path d="M0 35H302" stroke="#33383e"/><circle cx="18" cy="18" r="4" fill="#d9b979"/><circle cx="34" cy="18" r="4" fill="#6f7880"/><circle cx="50" cy="18" r="4" fill="#6f7880"/><text x="24" y="74" fill="#8c959f" font-family="monospace" font-size="14">const approach = {</text><text x="40" y="104" fill="#d9b979" font-family="monospace" font-size="14">  understand,</text><text x="40" y="130" fill="#c5c6c9" font-family="monospace" font-size="14">  build, test, refine</text><text x="24" y="156" fill="#8c959f" font-family="monospace" font-size="14">};</text></g></g></svg>
