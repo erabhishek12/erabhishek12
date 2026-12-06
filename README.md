@@ -1,43 +1,56 @@
-<p align="center"><img src="assets/developer-banner.svg" width="100%" alt="Abhishek Kumar — Developer. Useful software. Thoughtful interfaces. Web, mobile and desktop."></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero.png">
+  <img src="assets/profile-hero.gif" width="100%" alt="Abhishek Kumar — animated developer universe. Ideas into interfaces; interfaces into useful software. Web, mobile and desktop.">
+</picture>
 
-<p align="center"><a href="https://erabhi.in"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp; <a href="mailto:abhishekyadav954698@gmail.com">Email</a> &nbsp; / &nbsp; <a href="https://github.com/erabhishek12?tab=repositories">Explore my work</a></p>
+<p align="center">
+  <a href="https://erabhi.in"><img src="assets/link-portfolio.svg" width="30%" alt="Visit my portfolio"></a>
+  <a href="https://github.com/erabhishek12?tab=repositories"><img src="assets/link-projects.svg" width="30%" alt="Explore my repositories"></a>
+  <a href="mailto:abhishekyadav954698@gmail.com"><img src="assets/link-connect.svg" width="30%" alt="Get in touch by email"></a>
+</p>
 
-## I like building things people can actually use.
+## A developer mindset. A maker's curiosity.
 
-I'm **Abhishek Kumar**, a B.Tech Computer Science student at **A.M.I.T Shivdham**, based in Bihar, India. I build web applications and practical tools, and take selected projects onto Android and desktop.
+I'm **Abhishek Kumar**, a **B.Tech Computer Science student at A.M.I.T Shivdham**, based in Bihar, India. I turn practical problems into web applications—and bring selected projects to Android and desktop.
 
-My work spans student transport, learning tools, small-business workflows and local-first utilities. I care about the parts between a working prototype and a usable product: clear interfaces, file handling, authentication, offline behaviour, deployment and documentation.
+I enjoy the whole product journey: shaping the interface, connecting the data, handling edge cases, testing the workflow and getting it into someone's hands. My interests extend into **AI, automation and security**, with a simple principle: **build something useful, then make it better.**
 
-### Selected work
+## Selected builds ↗
 
-| Project | What I'm building | Stack |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/erabhishek12/campusride-app"><img src="assets/campusride.svg" width="100%" alt="CampusRide — React, Supabase and Leaflet; ride booking and pooling for college students."></a></td>
+<td width="50%"><a href="https://github.com/erabhishek12/dukaan-wala"><img src="assets/dukaan.svg" width="100%" alt="Dukaan Wala — JavaScript, Firebase and IndexedDB; billing, khata and offline-first retail workflows."></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/erabhishek12/doubt-desk"><img src="assets/doubtdesk.svg" width="100%" alt="Doubt Desk — React and Node.js; notebook-inspired AI study helper."></a></td>
+<td width="50%"><a href="https://github.com/erabhishek12/PaperKit"><img src="assets/paperkit.svg" width="100%" alt="PaperKit — React, Capacitor and Electron; on-device document tools for web, Android and Windows."></a></td>
+</tr>
+</table>
+
+<sub>Original project illustrations. Each card links to its repository—explore the source, documentation and current limitations.</sub>
+
+## The toolkit
+
+<img src="assets/toolkit.png" width="100%" alt="JavaScript, React, Node.js, Supabase, Firebase, Electron, Capacitor, Git and GitHub.">
+
+**Also in the workflow:** HTML, CSS, SQL, Vite, Playwright, browser file APIs and local-first data storage. I choose the tools around the problem, not the other way around.
+
+## From an idea to something that works
+
+| Understand | Build | Refine |
 | :--- | :--- | :--- |
-| [**CampusRide ↗**](https://github.com/erabhishek12/campusride-app) | Ride booking and pooling for college students, with student/driver flows and live maps. | React · Supabase · Leaflet |
-| [**Dukaan Wala ↗**](https://github.com/erabhishek12/dukaan-wala) | A digital toolkit for small retailers: billing, khata, product management and offline-first workflows. | JavaScript · Firebase · IndexedDB |
-| [**Doubt Desk ↗**](https://github.com/erabhishek12/doubt-desk) | A mobile-first study helper with solve, quiz and chat workflows in a notebook-inspired interface. | React · Node.js · AI APIs |
-| [**PaperKit ↗**](https://github.com/erabhishek12/PaperKit) | On-device PDF, image and everyday tools, with Android and Windows editions. | React · Capacitor · Electron |
+| Start with the person and their actual workflow. | Bring the interface, data and device behaviour together. | Test edge cases, improve the experience and document the limits. |
 
-### My toolkit
+I'm continuing to deepen my understanding of application architecture, security and AI-assisted experiences through hands-on projects. **Learning in public is part of the process—not a claim to know everything.**
 
-**Interfaces** &nbsp; JavaScript, React, HTML, CSS, Vite  
-**Application services** &nbsp; Node.js, Supabase, Firebase, SQL  
-**Device & local-first work** &nbsp; Capacitor, Electron, IndexedDB, browser file APIs  
-**Workflow** &nbsp; Git, GitHub, Playwright, build and deployment tooling
+## Outside the editor
 
-I choose the stack around the problem—not the other way around. Some projects use React; others are better served by straightforward JavaScript.
+Photography is my other way of noticing the details. Find that side of my work at [**Nature Lens by Abhi ↗**](https://www.instagram.com/naturelensbyabhi).
 
-### What matters in my work
+Have an interesting problem, a thoughtful project or a collaboration in mind?
 
-- **Useful first.** Start with a real workflow and remove unnecessary steps.
-- **Own the whole path.** Think through the UI, data, permissions, edge cases and release process.
-- **Be honest about limits.** Test what can be tested and document what still needs validation.
-- **Keep learning in public.** Explore security, AI and automation through practical projects.
-
-### Beyond the editor
-
-Photography is my other way of paying attention to detail. You can find it at [**Nature Lens by Abhi ↗**](https://www.instagram.com/naturelensbyabhi).
-
-Have a thoughtful project, a useful problem or a collaboration in mind? [**Let's talk.**](mailto:abhishekyadav954698@gmail.com)
+**[Let's build something worth using. ↗](mailto:abhishekyadav954698@gmail.com)**
 
 ---
-<sub>Based in Bihar, India · [erabhi.in](https://erabhi.in) · Learning by building.</sub>
+<p align="center"><sub><strong>IDEAS → INTERFACES → IMPACT</strong><br>Bihar, India · <a href="https://erabhi.in">erabhi.in</a> · Learning by building.</sub></p>
